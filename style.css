@@ -37,3 +37,12 @@ h2 {
 p {
   color: #333;
 }
+
+@media (min-width: 600px) {
+  section {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 500px;
+  }
+}
