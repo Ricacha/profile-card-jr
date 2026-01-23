@@ -20,7 +20,7 @@ section {
   border: 5px solid black;
   text-align: center;
   font-family: sans-serif;
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.9);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
 }
 
 img {
@@ -38,11 +38,27 @@ p {
   color: #333;
 }
 
+.skills-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+span {
+  background-color: aliceblue;
+  padding: 5px;
+  border-radius: 12px;
+}
+
 @media (min-width: 600px) {
   section {
     display: flex;
     flex-direction: row;
     align-items: center;
     width: 500px;
+  }
+
+  .skills-container {
+    grid-template-columns: 1fr 1fr 1fr;
   }
 }
